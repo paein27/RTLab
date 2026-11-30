@@ -5,7 +5,7 @@
 // Para refrescar las publicaciones basta con volver a compilar (`npm run build`),
 // por ejemplo con una tarea programada diaria en el servidor.
 //
-// Requiere la variable de entorno ADS_API_KEY (ver .env.example).
+// Requiere la variable de entorno ADS_API_KEY (ver README).
 import site from "../data/site.json";
 import manualData from "../data/publications.json";
 

@@ -28,3 +28,6 @@ Fotos estudiantes-*/
 
 # configuración local del editor/asistente
 .claude/
+
+# Documentos de trabajo que no son parte del sitio
+*.xlsx

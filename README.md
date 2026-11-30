@@ -49,7 +49,7 @@ Sitio web del **Radio Transients Lab (RTL)**, Astroengineering Center UC (AIUC),
 Las publicaciones se leen de la biblioteca pública de ADS (`site.json → ads.libraryId`) **al compilar**. El token nunca llega al navegador.
 
 1. Genera un token en <https://ui.adsabs.harvard.edu> → *Account* → *Settings* → *API Token*. La biblioteca tiene que ser pública o pertenecer a la cuenta del token.
-2. Copia `.env.example` como `.env` y completa `ADS_API_KEY=...`.
+2. Define la variable de entorno `ADS_API_KEY` con el token: en Cloudflare Pages (*Settings → Variables and Secrets*) o, en local, en un archivo `.env` con `ADS_API_KEY=...` (no se sube a git).
 3. Ejecuta `npm run build`. Cada build trae la lista actualizada; para que se actualice sola basta con programar un build diario en el servidor.
 
 ### Lista manual (sin token)

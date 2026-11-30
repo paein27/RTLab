@@ -29,10 +29,13 @@
     "group": "postdocs",
     "position": "Postdoctoral Researcher",
     "img": "/images/miembros/ajay-kumar.jpg",
-    "bio": "",
+    "bio": "I am a radio astronomer studying FRBs, pulsars and long-period transients with ALMA, the GMRT and the VLA, and developing machine-learning tools for burst classification and real-time RFI mitigation. Before joining the AIUC, I was a researcher at RRI, Bangalore, and NCRA, Pune. I received my Ph.D in 2025 from the Tata Institute of Fundamental Research (TIFR), Mumbai, and my M.Sc. in Physics from IIT Madras.",
     "profiles": {},
-    "adsNames": [],
-    "pending": true
+    "adsNames": [
+      "Kumar, A."
+    ],
+    "education": "Ph.D., TIFR Mumbai (2025); M.Sc. Physics, IIT Madras",
+    "area": "FRBs, pulsars & ML"
   },
   {
     "name": "Luis Rodriguez",
@@ -89,15 +92,15 @@
     "group": "engineers",
     "position": "Electronics Group Leader & Computing Resources Manager",
     "education": "Electrical Engineer, UC Chile",
-    "area": "Electronics & Astrophysics Team Leader",
+    "area": "Electronics & Data Science Division Lead",
     "img": "/images/miembros/ignacio-wang.jpg",
-    "bio": "",
+    "bio": "Electrical Engineer from UC Chile and lead of the Electronics and Data Science Division at the RTLab. I specialize in high-frequency hardware and have been in charge of multiple projects on low-noise amplifiers and reconfigurable filters. I'm also passionate about computer hardware and tinkering with electronics.",
     "profiles": {},
     "adsNames": [
       "Wang Cabrera, I.",
       "Wang, I."
     ],
-    "pending": true
+    "hobbies": "Running, cooking, sleeping (in that order)"
   },
   {
     "name": "Josefina Vera Casanova",
@@ -125,15 +128,14 @@
     ]
   },
   {
-    "name": "Javiera",
-    "slug": "javiera",
+    "name": "Javiera Salas",
+    "slug": "javiera-salas",
     "group": "admin",
-    "position": "Administrative Staff",
+    "position": "Administrative Assistant",
     "img": "",
-    "bio": "",
+    "bio": "Actress and theatre producer. At RTLab, I work as an administrative assistant, coordinating financial projects, managing outreach and communications, and supporting the lab's day-to-day operations.",
     "profiles": {},
-    "adsNames": [],
-    "pending": true
+    "adsNames": []
   },
   {
     "name": "María Eliana",
@@ -192,14 +194,18 @@
     "name": "Vicente Florez",
     "slug": "vicente-florez",
     "group": "students",
-    "position": "Graduate Student",
+    "position": "MSc Student in Electrical Engineering",
     "img": "/images/miembros/vicente-florez.jpg",
-    "bio": "",
-    "profiles": {},
+    "bio": "I am an Electrical Engineer from UC Chile, where I also received my B.Sc. in Engineering. I am currently pursuing an M.Sc. in Electrical Engineering at UC Chile. My research focuses on non-cryogenic broadband low-noise amplifiers (LNAs) for radio astronomy receivers. My research interests include RF and microwave circuit design, low-noise front-ends, and analog/mixed signal design.",
+    "profiles": {
+      "linkedin": "https://www.linkedin.com/in/vicenteflorez"
+    },
     "adsNames": [
       "Florez, V."
     ],
-    "pending": true
+    "education": "Electrical Engineer & B.Sc. in Engineering, UC Chile",
+    "area": "Broadband LNAs",
+    "hobbies": "Cycling, running, reading"
   },
   {
     "name": "Nicolás Seguel",
@@ -439,24 +445,40 @@
     "group": "interns",
     "position": "Undergraduate Intern",
     "img": "/images/miembros/nicolas-allende.jpg",
-    "bio": "",
+    "bio": "Undergraduate student in Astronomy at UC Chile with a strong interest in radio astronomy and data analysis. Focused on studying Fast Radio Bursts (FRBs) and characterizing their energies.",
     "profiles": {},
     "adsNames": [
       "Allende, N."
     ],
-    "pending": true
+    "education": "Astronomy undergraduate, UC Chile",
+    "area": "FRB energetics"
   },
   {
     "name": "Santiago Arntz",
     "slug": "santiago-arntz",
     "group": "interns",
-    "position": "Undergraduate Intern",
+    "position": "Research Assistant",
     "img": "/images/miembros/santiago-arntz.jpg",
-    "bio": "",
+    "bio": "5th-year Electrical Engineering student at UC Chile and Research Assistant in the Electronics Division, designing a reconfigurable microstrip bandpass filter (3–6 GHz).",
     "profiles": {},
     "adsNames": [
       "Arntz, S."
     ],
-    "pending": true
+    "education": "Electrical Engineering student (5th year), UC Chile",
+    "area": "Electronics Division"
+  },
+  {
+    "name": "Macarena Torres Concha",
+    "slug": "macarena-torres",
+    "group": "interns",
+    "position": "Undergraduate Intern",
+    "education": "B.Sc. Astronomy; Engineering in Physics student (final year)",
+    "area": "L-band LNA (front-end)",
+    "img": "/images/miembros/macarena-torres.jpg",
+    "bio": "B.Sc. in Astronomy, currently in the final year of Engineering in Physics. Working on an L-band Low Noise Amplifier (LNA) covering 1.050–1.460 GHz, aimed at capturing the neutral hydrogen emission line among other astronomical signals, as part of the front-end system for the antennas developed at the UC Astroengineering Lab. Deeply passionate about astronomy, always ready to take on new challenges and motivated to learn more.",
+    "profiles": {},
+    "adsNames": [
+      "Torres, M."
+    ]
   }
 ]
